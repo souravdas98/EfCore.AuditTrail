@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net9.0;net10.0</TargetFrameworks>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+
+    <!-- NuGet metadata -->
+    <PackageId>EfCore.AuditTrail</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Sourav Pal</Authors>
+    <Description>
+      Zero-config audit trails for EF Core. Stamps CreatedAt/UpdatedAt/By
+      automatically and writes full change logs to an AuditLogs table.
+    </Description>
+    <PackageTags>efcore;audit;audit-trail;dotnet;entity-framework</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/you/EfCore.AuditTrail</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/you/EfCore.AuditTrail</RepositoryUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.*" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="8.0.*" />
+    <PackageReference Include="Microsoft.AspNetCore.Http.Abstractions" Version="2.2.*" PrivateAssets="none" />
+    <PackageReference Include="Microsoft.AspNetCore.Http" Version="2.2.*" PrivateAssets="none" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>
